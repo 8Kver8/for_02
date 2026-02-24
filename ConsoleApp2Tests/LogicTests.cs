@@ -12,63 +12,57 @@ namespace SecondApp.Tests
     public class LogicTests
     {
         [TestMethod()]
-        public void Test1()
+        public void TestDigitByDigit()
         {
             int x = 5;
             int y = 3;
-            int expected = 15;
             int actual = Logic.Multiply(x, y);
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(15, actual);
         }
 
         [TestMethod()]
-        public void Test2()
+        public void TestNumberByNumber()
         {
             int x = 10;
             int y = 10;
-            int expected = 100;
             int actual = Logic.Multiply(x, y);
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(100, actual);
         }
 
         [TestMethod()]
-        public void Test3()
+        public void TestOneByOne()
         {
             int x = 1;
             int y = 1;
-            int expected = 1;
             int actual = Logic.Multiply(x, y);
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(1, actual);
         }
 
         [TestMethod()]
-        public void Test4()
+        public void TestDigitByNumber()
         {
             int x = 1;
             int y = 100;
-            int expected = 100;
             int actual = Logic.Multiply(x, y);
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(100, actual);
         }
 
         [TestMethod()]
-        public void Test5()
+        public void TestThreeDigitByThreeDigit()
         {
             int x = 999;
             int y = 999;
-            int expected = 998001;
             int actual = Logic.Multiply(x, y);
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(998001, actual);
         }
 
         [TestMethod()]
-        public void Test6()
+        public void TestFourDigitByTwoDigit()
         {
             int x = 8651;
             int y = 28;
-            int expected = 242228;
             int actual = Logic.Multiply(x, y);
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(242228, actual);
         }
     }
 }
